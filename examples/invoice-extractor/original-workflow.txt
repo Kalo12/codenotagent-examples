@@ -1,0 +1,7 @@
+Invoice Field Extractor agent
+A frontier model reads every PDF text dump.
+
+1. Call the LLM. Prompt: extract vendor, invoice number, date, tax, and total from this invoice text and return JSON.
+2. Call the LLM. Prompt: validate that tax plus line items equal the total.
+3. Call the LLM. Prompt: format the extracted fields as a clean JSON object for the ledger.
+4. If totals look odd, call the frontier model to debug the mismatch and explain the edge case.
