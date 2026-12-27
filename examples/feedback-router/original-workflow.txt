@@ -1,0 +1,8 @@
+Customer Feedback Router agent
+Each survey comment is sent to a frontier model.
+
+1. Call the LLM. Prompt: classify the topic as bug, billing, shipping, or praise.
+2. Call the LLM. Prompt: score sentiment as positive, negative, or neutral.
+3. Call the LLM. Prompt: route the comment to engineering, finance, logistics, or success.
+4. Call the LLM. Prompt: decide whether to escalate if the customer is angry.
+5. If the comment is sarcastic, call the frontier model to debug the route and explain the edge case.

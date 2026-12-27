@@ -1,0 +1,122 @@
+[
+  {
+    "id": "sample-1",
+    "input": "The checkout page crashes and I am angry about this bug.",
+    "expected": {
+      "topic": "bug",
+      "sentiment": "negative",
+      "route": "engineering",
+      "escalate": "yes"
+    }
+  },
+  {
+    "id": "sample-2",
+    "input": "I was charged twice and I am frustrated with billing.",
+    "expected": {
+      "topic": "billing",
+      "sentiment": "negative",
+      "route": "finance",
+      "escalate": "yes"
+    }
+  },
+  {
+    "id": "sample-3",
+    "input": "The package arrived late and shipping was terrible.",
+    "expected": {
+      "topic": "shipping",
+      "sentiment": "negative",
+      "route": "logistics",
+      "escalate": "yes"
+    }
+  },
+  {
+    "id": "sample-4",
+    "input": "Love the new dashboard, great work and thanks.",
+    "expected": {
+      "topic": "praise",
+      "sentiment": "positive",
+      "route": "success",
+      "escalate": "no"
+    }
+  },
+  {
+    "id": "sample-5",
+    "input": "There is a bug in search, results are broken.",
+    "expected": {
+      "topic": "bug",
+      "sentiment": "neutral",
+      "route": "engineering",
+      "escalate": "no"
+    }
+  },
+  {
+    "id": "sample-6",
+    "input": "Please refund the extra invoice charge.",
+    "expected": {
+      "topic": "billing",
+      "sentiment": "neutral",
+      "route": "finance",
+      "escalate": "no"
+    }
+  },
+  {
+    "id": "sample-7",
+    "input": "Shipping was fast and the box arrived in good shape. Thanks.",
+    "expected": {
+      "topic": "shipping",
+      "sentiment": "positive",
+      "route": "logistics",
+      "escalate": "no"
+    }
+  },
+  {
+    "id": "sample-8",
+    "input": "Great support team, I am happy with the help.",
+    "expected": {
+      "topic": "praise",
+      "sentiment": "positive",
+      "route": "success",
+      "escalate": "no"
+    }
+  },
+  {
+    "id": "sample-9",
+    "input": "The mobile app has a crash on launch. Urgent.",
+    "expected": {
+      "topic": "bug",
+      "sentiment": "neutral",
+      "route": "engineering",
+      "escalate": "no"
+    }
+  },
+  {
+    "id": "sample-10",
+    "input": "Billing portal is fine, just confirming my receipt.",
+    "expected": {
+      "topic": "billing",
+      "sentiment": "neutral",
+      "route": "finance",
+      "escalate": "no"
+    }
+  },
+  {
+    "id": "sample-11",
+    "input": "Where is my shipment? Delivery is delayed and I am angry.",
+    "expected": {
+      "topic": "shipping",
+      "sentiment": "negative",
+      "route": "logistics",
+      "escalate": "yes"
+    }
+  },
+  {
+    "id": "sample-12",
+    "input": "Wonderful onboarding, excellent product, thank you.",
+    "expected": {
+      "topic": "praise",
+      "sentiment": "positive",
+      "route": "success",
+      "escalate": "no"
+    }
+  }
+]
