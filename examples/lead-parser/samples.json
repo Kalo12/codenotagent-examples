@@ -1,0 +1,122 @@
+[
+  {
+    "id": "sample-1",
+    "input": "Name: Maya Chen\nCompany: Northwind\nEmail: maya@northwind.example\nWe would like a product demo next week.",
+    "expected": {
+      "name": "Maya Chen",
+      "company": "Northwind",
+      "email": "maya@northwind.example",
+      "intent": "demo"
+    }
+  },
+  {
+    "id": "sample-2",
+    "input": "Name: Luis Ortega\nCompany: Contoso\nEmail: luis@contoso.example\nPlease send pricing for 40 seats.",
+    "expected": {
+      "name": "Luis Ortega",
+      "company": "Contoso",
+      "email": "luis@contoso.example",
+      "intent": "pricing"
+    }
+  },
+  {
+    "id": "sample-3",
+    "input": "Name: Priya Shah\nCompany: Helios\nEmail: priya@helios.example\nOur admin is locked out and needs support.",
+    "expected": {
+      "name": "Priya Shah",
+      "company": "Helios",
+      "email": "priya@helios.example",
+      "intent": "support"
+    }
+  },
+  {
+    "id": "sample-4",
+    "input": "Name: Owen Blake\nCompany: Bluebird\nEmail: owen@bluebird.example\nWe want to discuss a partnership.",
+    "expected": {
+      "name": "Owen Blake",
+      "company": "Bluebird",
+      "email": "owen@bluebird.example",
+      "intent": "partnership"
+    }
+  },
+  {
+    "id": "sample-5",
+    "input": "Name: Nina Kovacs\nCompany: Oak Iron\nEmail: nina@oakiron.example\nCan we book a demo for Friday?",
+    "expected": {
+      "name": "Nina Kovacs",
+      "company": "Oak Iron",
+      "email": "nina@oakiron.example",
+      "intent": "demo"
+    }
+  },
+  {
+    "id": "sample-6",
+    "input": "Name: Hiro Tanaka\nCompany: Pioneer\nEmail: hiro@pioneer.example\nWhat is the annual pricing?",
+    "expected": {
+      "name": "Hiro Tanaka",
+      "company": "Pioneer",
+      "email": "hiro@pioneer.example",
+      "intent": "pricing"
+    }
+  },
+  {
+    "id": "sample-7",
+    "input": "Name: Amira Sol\nCompany: Lumen\nEmail: amira@lumen.example\nPlease open a support ticket for billing access.",
+    "expected": {
+      "name": "Amira Sol",
+      "company": "Lumen",
+      "email": "amira@lumen.example",
+      "intent": "support"
+    }
+  },
+  {
+    "id": "sample-8",
+    "input": "Name: Chris Adeyemi\nCompany: Cedar\nEmail: chris@cedar.example\nInterested in a reseller partnership.",
+    "expected": {
+      "name": "Chris Adeyemi",
+      "company": "Cedar",
+      "email": "chris@cedar.example",
+      "intent": "partnership"
+    }
+  },
+  {
+    "id": "sample-9",
+    "input": "Name: Elena Rossi\nCompany: Atlas\nEmail: elena@atlas.example\nWe want a live demo with our ops team.",
+    "expected": {
+      "name": "Elena Rossi",
+      "company": "Atlas",
+      "email": "elena@atlas.example",
+      "intent": "demo"
+    }
+  },
+  {
+    "id": "sample-10",
+    "input": "Name: Samir Patel\nCompany: Redwood\nEmail: samir@redwood.example\nSend pricing for the enterprise plan.",
+    "expected": {
+      "name": "Samir Patel",
+      "company": "Redwood",
+      "email": "samir@redwood.example",
+      "intent": "pricing"
+    }
+  },
+  {
+    "id": "sample-11",
+    "input": "Name: Jonah Berg\nCompany: Sable\nEmail: jonah@sable.example\nNeed support resetting SSO.",
+    "expected": {
+      "name": "Jonah Berg",
+      "company": "Sable",
+      "email": "jonah@sable.example",
+      "intent": "support"
+    }
+  },
+  {
+    "id": "sample-12",
+    "input": "Name: Leah Kim\nCompany: Kite\nEmail: leah@kite.example\nExploring a technology partnership this quarter.",
+    "expected": {
+      "name": "Leah Kim",
+      "company": "Kite",
+      "email": "leah@kite.example",
+      "intent": "partnership"
+    }
+  }
+]

@@ -1,0 +1,8 @@
+Sales Lead Email Parser agent
+Every inbound sales email is sent through a frontier model.
+
+1. Call the LLM. Prompt: extract the sender name, company, and email address from this message.
+2. Call the LLM. Prompt: classify intent as demo, pricing, support, or partnership.
+3. Call the LLM. Prompt: write a one-sentence summary of what the lead wants.
+4. Call the LLM. Prompt: draft a short reply the SDR can edit.
+5. If the intent is unclear, call the frontier model to debug the parse and explain the edge case.
