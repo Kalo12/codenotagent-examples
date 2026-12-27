@@ -1,0 +1,8 @@
+Support Ticket Tagger agent
+This loop runs a frontier model on every inbound ticket.
+
+1. Call the frontier LLM with the ticket body. Prompt: classify this support ticket into billing, bug, account, or feature and return JSON.
+2. Call the frontier LLM. Prompt: assign priority high or normal from urgency keywords in the ticket.
+3. Call the frontier LLM. Prompt: write a one-sentence summary of the ticket for the agent inbox.
+4. Call the frontier LLM. Prompt: route the ticket to the billing, engineering, success, or product queue.
+5. If the model is unsure, call the frontier LLM again to debug the classification and explain the ambiguous edge case.

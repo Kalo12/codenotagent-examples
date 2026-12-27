@@ -1,0 +1,110 @@
+[
+  {
+    "id": "sample-1",
+    "input": "Urgent: I was charged twice on my subscription invoice this month.",
+    "expected": {
+      "category": "billing",
+      "priority": "high",
+      "queue": "billing"
+    }
+  },
+  {
+    "id": "sample-2",
+    "input": "Please refund the duplicate payment listed on invoice 4412.",
+    "expected": {
+      "category": "billing",
+      "priority": "normal",
+      "queue": "billing"
+    }
+  },
+  {
+    "id": "sample-3",
+    "input": "The export button crashes with a 500 error on Safari. Urgent.",
+    "expected": {
+      "category": "bug",
+      "priority": "high",
+      "queue": "engineering"
+    }
+  },
+  {
+    "id": "sample-4",
+    "input": "Please add a dark mode theme toggle to settings.",
+    "expected": {
+      "category": "feature",
+      "priority": "normal",
+      "queue": "product"
+    }
+  },
+  {
+    "id": "sample-5",
+    "input": "I am locked out after too many password attempts. Urgent, I need access today.",
+    "expected": {
+      "category": "account",
+      "priority": "high",
+      "queue": "success"
+    }
+  },
+  {
+    "id": "sample-6",
+    "input": "Can you change the email on my account profile?",
+    "expected": {
+      "category": "account",
+      "priority": "normal",
+      "queue": "success"
+    }
+  },
+  {
+    "id": "sample-7",
+    "input": "The dashboard is broken and shows a blank screen. Urgent.",
+    "expected": {
+      "category": "bug",
+      "priority": "high",
+      "queue": "engineering"
+    }
+  },
+  {
+    "id": "sample-8",
+    "input": "I would like a CSV export feature for weekly reports.",
+    "expected": {
+      "category": "feature",
+      "priority": "normal",
+      "queue": "product"
+    }
+  },
+  {
+    "id": "sample-9",
+    "input": "My payment failed and the receipt never arrived.",
+    "expected": {
+      "category": "billing",
+      "priority": "normal",
+      "queue": "billing"
+    }
+  },
+  {
+    "id": "sample-10",
+    "input": "The login form rejects my 2fa code every morning.",
+    "expected": {
+      "category": "account",
+      "priority": "normal",
+      "queue": "success"
+    }
+  },
+  {
+    "id": "sample-11",
+    "input": "The app throws an exception when I save a draft. Urgent.",
+    "expected": {
+      "category": "bug",
+      "priority": "high",
+      "queue": "engineering"
+    }
+  },
+  {
+    "id": "sample-12",
+    "input": "Please add SSO support as a new feature this quarter.",
+    "expected": {
+      "category": "feature",
+      "priority": "normal",
+      "queue": "product"
+    }
+  }
+]
