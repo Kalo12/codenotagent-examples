@@ -2,7 +2,7 @@
 
 [![CodeNotAgent Score](https://codenotagent.com/api/badge?score=40)](https://codenotagent.com)
 
-Before-and-after examples that turn repetitive LLM agent loops into tested, deterministic Python and TypeScript.
+Before-and-after examples that turn repetitive LLM agent loops into tested, deterministic Python, TypeScript, and n8n Code node JavaScript.
 
 [CodeNotAgent](https://codenotagent.com) takes a workflow description plus labeled input/output samples and writes plain rule-based code for the steps that do not need a model. Each generated module replays your samples in unit tests, and inputs the rules cannot decide are flagged with `needs_fallback()` so you can send only those to a model.
 
@@ -25,6 +25,10 @@ Each folder under `examples/` contains:
 - `samples.json`: the 12 labeled samples used to fit and test the rules
 - `python/`: the generated module and its sample tests
 - `typescript/`: the generated module and its sample tests
+- `n8n-code-node.js`: the same rules as an n8n Code node (JavaScript, Run Once for All Items). Each item gets `result`, `needs_fallback`, `confidence`, and `matched_rule`, so an IF node on `needs_fallback` can send only undecided items to your LLM node
+- `N8N-SETUP.md`: 3-step n8n setup (Code node, IF node, two branches) plus a Make.com router snippet
+
+New to the n8n pattern? Read [Use an n8n Code node instead of OpenAI](https://codenotagent.com/guides/n8n-code-node-instead-of-openai).
 
 ## Run the tests
 
@@ -36,6 +40,9 @@ for d in examples/*/python; do (cd "$d" && python3 *_test.py); done
 
 # TypeScript: all 4 workflows
 for f in examples/*/typescript/*.test.ts; do node "$f"; done
+
+# n8n Code node: all 4 workflows, checked against samples.json in a mock $input.all() sandbox
+node n8n-sandbox-test.mjs
 ```
 
 With pytest:
@@ -55,7 +62,7 @@ python3 examples/ticket-tagger/python/support_ticket_tagger.py "Urgent: I was ch
 
 ## Convert your own workflow
 
-Paste a workflow and a few labeled samples at [codenotagent.com/convert](https://codenotagent.com/convert) to get the Python or TypeScript code, the replay and holdout results, and a savings receipt.
+Paste a workflow and a few labeled samples at [codenotagent.com/convert](https://codenotagent.com/convert) to get the Python, TypeScript, or n8n Code node code, the replay and holdout results, and a savings receipt.
 
 ## License
 
